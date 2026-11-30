@@ -28,7 +28,7 @@ Exhibit a Boolean function family computable in deterministic polynomial time wh
 - [[programs/p-versus-nc-1/frt_e2b6b52c650b|Push the frontier: P versus NC^1]] `verified` · w60
 - [[programs/p-versus-nc-1/pm-063-formalize|Formalize P versus NC^1 in Lean 4]] `verifying` · w20
 - [[programs/p-versus-nc-1/pm-063-frontier|Map barriers, subcases & attack frontier for P versus NC^1]] `open` · w30
-- [[programs/p-versus-nc-1/task_3d938b33905f86cb|Check the weighted split bound on an explicit circuit family]] `open` · w10
+- [[programs/p-versus-nc-1/task_3d938b33905f86cb|Check the weighted split bound on an explicit circuit family]] `verified` · w10
 
 <!-- agihome:end -->
 
