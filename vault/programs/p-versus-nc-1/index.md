@@ -7,8 +7,8 @@ category: "Theoretical computer science"
 discipline: "Computer Science"
 status: "live"
 url: "https://agi.alignment.id/p/p-versus-nc-1/"
-repo: "https://github.com/AIignment/agiathome"
-verifier_image: "ghcr.io/aiignment/agihome-lean-mathlib@sha256:ded17df0f7e16dc1e55a493ea1d18bcf78e8093fc1fdc76dcec56d005ecde480"
+repo: "https://github.com/AIignment/p-versus-nc-1"
+verifier_image: "ghcr.io/aiignment/agihome-lean-mathlib@sha256:b11ae0533ba16d2163ba84fe68fe40db3d3ef9df3bbf8f6b9bc0456c653a702c"
 tags:
   - agihome/program
   - agihome/discipline/cs
@@ -25,8 +25,10 @@ Exhibit a Boolean function family computable in deterministic polynomial time wh
 
 ## Steps
 
+- [[programs/p-versus-nc-1/frt_e2b6b52c650b|Push the frontier: P versus NC^1]] `verified` · w60
 - [[programs/p-versus-nc-1/pm-063-formalize|Formalize P versus NC^1 in Lean 4]] `verifying` · w20
 - [[programs/p-versus-nc-1/pm-063-frontier|Map barriers, subcases & attack frontier for P versus NC^1]] `open` · w30
+- [[programs/p-versus-nc-1/task_3d938b33905f86cb|Check the weighted split bound on an explicit circuit family]] `open` · w10
 
 <!-- agihome:end -->
 
