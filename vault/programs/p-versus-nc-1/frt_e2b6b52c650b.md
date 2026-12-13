@@ -6,7 +6,7 @@ title: "Push the frontier: P versus NC^1"
 kind: "think"
 status: "verified"
 weight: 60
-downstream: 1
+downstream: 2
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/p-versus-nc-1/#step-frt_e2b6b52c650b"
